@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Прайм Мясо — Фермерская открытость</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Brygada+1918:ital,wght@0,600;0,700;1,400&family=Geologica:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --color-bg: #f7f4ef;
+      --color-surface: #ece5d9;
+      --color-text: #282321;
+      --color-muted: #6e645e;
+      --color-line: #dbd2c3;
+      --accent: #b55438;
+      --font-display: "Brygada 1918", serif;
+      --font-body: "Geologica", sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--color-bg); color: var(--color-text); font: 400 16px/1.6 var(--font-body); }
+    .container { min-height: 100vh; padding: 32px 20px 44px; max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; justify-content: space-between; gap: 40px; }
+    .top { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--color-line); padding-bottom: 16px; }
+    .name { font-family: var(--font-display); font-size: 26px; font-weight: 700; }
+    .badge-point { font-size: 13px; color: var(--color-muted); }
+    .middle { max-width: 780px; margin: 10px 0; }
+    .prehead { font-size: 14px; color: var(--accent); font-weight: 600; margin-bottom: 14px; }
+    h1 { font-family: var(--font-display); font-size: clamp(34px, 5.4vw, 56px); font-weight: 700; line-height: 1.12; margin-bottom: 22px; text-wrap: balance; }
+    .lead-p { font-size: 18px; color: var(--color-muted); line-height: 1.55; margin-bottom: 32px; text-wrap: pretty; }
+    .cta-flex { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+    .button-terra { background: var(--accent); color: #fff; padding: 14px 28px; border-radius: 6px; text-decoration: none; font-weight: 500; font-size: 16px; }
+    .button-sub { color: var(--color-text); border: 1px solid var(--color-line); background: var(--color-surface); padding: 14px 22px; border-radius: 6px; text-decoration: none; font-size: 15px; }
+    .bottom-points { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; border-top: 1px solid var(--color-line); padding-top: 24px; }
+    .point-box h4 { font-family: var(--font-display); font-size: 18px; margin-bottom: 4px; }
+    .point-box p { font-size: 13px; color: var(--color-muted); }
+    @media (max-width: 650px) {
+      .top { flex-direction: column; gap: 6px; }
+      .cta-flex { flex-direction: column; align-items: stretch; }
+      .button-terra, .button-sub { text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="top">
+      <div class="name">Прайм Мясо</div>
+      <div class="badge-point">Красногорск, Подмосковный б-р, 1, 08:30–21:00</div>
+    </header>
+
+    <div class="middle">
+      <div class="prehead">Прямые поставки с Фуд Сити каждое утро</div>
+      <h1>Честный вес и охлаждённое мясо для вашей кухни</h1>
+      <p class="lead-p">Отбираем мясо лично на оптовых площадках в 6 утра, привозим в Павшинскую пойму и разделываем при клиенте. Без химических растворов, без скрытой заморозки и без обвеса.</p>
+      
+      <div class="cta-flex">
+        <a href="#order" class="button-terra">Заказать доставку в WhatsApp / Telegram</a>
+        <a href="tel:+79255401288" class="button-sub">+7 (925) 540-12-88</a>
+      </div>
+    </div>
+
+    <div class="bottom-points">
+      <div class="point-box">
+        <h4>Точный вес</h4>
+        <p>Взвешивание до грамма, оплата при получении после осмотра</p>
+      </div>
+      <div class="point-box">
+        <h4>Быстрая доставка</h4>
+        <p>По всей Павшинской пойме до двери от 1000 ₽</p>
+      </div>
+      <div class="point-box">
+        <h4>Разделка на заказ</h4>
+        <p>Нарубим стейки, зачистим вырезку или сделаем фарш при вас</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

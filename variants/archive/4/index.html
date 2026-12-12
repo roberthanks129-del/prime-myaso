@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Прайм Мясо — Городской стрит-маркет</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Unbounded:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --color-bg: #ffffff;
+      --color-surface: #f7f7f7;
+      --color-text: #121212;
+      --color-muted: #5e5e5e;
+      --color-line: #e3e3e3;
+      --accent: #8f1d1d;
+      --font-display: "Russo One", sans-serif;
+      --font-body: "Unbounded", sans-serif;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--color-bg); color: var(--color-text); font: 400 15px/1.5 var(--font-body); }
+    .screen { min-height: 100vh; padding: 24px 20px 40px; max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; justify-content: space-between; gap: 32px; }
+    .header-line { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--color-text); padding-bottom: 16px; }
+    .logo-badge { background: var(--color-text); color: #fff; font-family: var(--font-display); font-size: 20px; padding: 6px 12px; letter-spacing: 0.05em; }
+    .header-info { font-size: 13px; font-weight: 600; }
+    .hero-core { display: flex; flex-direction: column; gap: 20px; max-width: 860px; margin: 20px 0; }
+    .tag-live { align-self: flex-start; background: var(--accent); color: #fff; font-size: 11px; font-weight: 700; text-transform: uppercase; padding: 4px 10px; border-radius: 2px; }
+    h1 { font-family: var(--font-display); font-size: clamp(32px, 5.8vw, 62px); line-height: 1.05; letter-spacing: 0.02em; text-transform: uppercase; }
+    .lead-text { font-size: 16px; color: var(--color-muted); line-height: 1.6; max-width: 660px; }
+    .cta-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn-dark { background: var(--color-text); color: #fff; padding: 15px 26px; font-size: 14px; font-weight: 700; text-decoration: none; border-radius: 4px; }
+    .btn-wine { background: var(--accent); color: #fff; padding: 15px 26px; font-size: 14px; font-weight: 700; text-decoration: none; border-radius: 4px; }
+    .market-tags { display: flex; flex-wrap: wrap; gap: 10px; border-top: 2px solid var(--color-text); padding-top: 20px; }
+    .m-tag { background: var(--color-surface); border: 1px solid var(--color-line); padding: 10px 16px; font-size: 13px; font-weight: 600; }
+    @media (max-width: 650px) {
+      .header-line { flex-direction: column; align-items: flex-start; gap: 10px; }
+      .cta-buttons { flex-direction: column; }
+      .btn-dark, .btn-wine { text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="screen">
+    <header class="header-line">
+      <div class="logo-badge">ПРАЙМ МЯСО</div>
+      <div class="header-info">Красногорск, Подмосковный б-р, 1, доставка от 1000 ₽</div>
+    </header>
+
+    <div class="hero-core">
+      <div class="tag-live">Прямой утренний привоз с Фуд Сити</div>
+      <h1>МЯСО ДЛЯ ЖИЗНИ И ГРИЛЯ В ПАВШИНСКОЙ ПОЙМЕ</h1>
+      <p class="lead-text">Отборная говядина, сочный шашлык в авторском маринаде, вырезка, ребра и домашний фарш. Закажи онлайн — привезем горячим курьером до квартиры.</p>
+      
+      <div class="cta-buttons">
+        <a href="#order" class="btn-wine">Быстрый заказ в Telegram</a>
+        <a href="#order" class="btn-dark">Заказ в WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="market-tags">
+      <div class="m-tag">🥩 Говядина и стейки</div>
+      <div class="m-tag">🔥 Шашлык и маринады</div>
+      <div class="m-tag">🔪 Фарш при клиенте</div>
+      <div class="m-tag">📦 Доставка от 1000 ₽</div>
+    </div>
+  </div>
+</body>
+</html>

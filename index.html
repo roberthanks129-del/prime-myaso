@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мясная лавка «Прайм Мясо» в Павшинской пойме: доставка свежего мяса</title>
+  <meta name="description" content="Свежее охлаждённое мясо утренней поставки с Фуд Сити: говядина, свинина, баранина, домашний фарш и шашлык. Лавка на Подмосковном бульваре, 1. Быстрая доставка по Павшинской пойме от 1000 рублей.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+  <script src="tweak-panel.js" defer></script>
+  <meta property="og:title" content="Мясная лавка «Прайм Мясо» в Павшинской пойме: доставка свежего мяса">
+  <meta property="og:description" content="Свежее охлаждённое мясо утренней поставки с Фуд Сити: говядина, свинина, баранина, домашний фарш и шашлык. Лавка на Подмосковном бульваре, 1. Быстрая доставка по Павшинской пойме от 1000 рублей.">
+  <meta property="og:image" content="https://prime-myaso-poima.pages.dev/og.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo-group">
+        <a href="#hero" class="logo-title">
+          <span>ПРАЙМ МЯСО</span>
+        </a>
+        <span class="logo-sub">Мясная лавка в Павшинской пойме</span>
+      </div>
+
+      <div class="header-info">
+        <div class="info-item">
+          <span class="info-label">Адрес лавки</span>
+          <span class="info-val">Красногорск, Подмосковный б-р, 1</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">Доставка</span>
+          <span class="info-val">По Пойме от 1000 рублей</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">Часы работы</span>
+          <span class="info-val">Ежедневно 08:30 до 21:00</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <a href="tel:+79255401288" class="btn-outline">+7 (925) 540-12-88</a>
+        <button type="button" class="btn-cart-toggle" id="headerCartBtn" aria-label="Открыть корзину">
+          <span>Корзина</span>
+          <span class="cart-counter" id="headerCartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Первый экран -->
+    <section class="hero-section" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="badge-fresh">
+              <span class="pulse-dot"></span>
+              <span>Привоз с Фуд Сити каждое утро к 08:30</span>
+            </div>
+
+            <h1>Свежее охлаждённое мясо с утреннего привоза прямо в Павшинской пойме</h1>
+
+            <p class="hero-lead">
+              Говядина травяного откорма, молодая баранина, нежная свинина, домашний фарш чистого помола и маринованный шашлык. Нарежем нужной толщины и привезём до квартиры за 40 минут.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#catalog" class="btn-main">Выбрать мясо на витрине</a>
+              <a href="https://wa.me/79255401288?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B5%20%D0%BC%D1%8F%D1%81%D0%B0%20%D0%B8%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D1%83" target="_blank" rel="noopener" class="btn-whatsapp">Заказ в WhatsApp</a>
+              <a href="https://t.me/prime_myaso_bot" target="_blank" rel="noopener" class="btn-telegram">Заказ в Telegram</a>
+            </div>
+          </div>
+
+          <div class="hero-image-card">
+            <img src="images/hero-meat.webp" alt="Свежий мраморный рибай и мясной срез на разделочной доске" class="hero-img" fetchpriority="high" width="800" height="600">
+            <div class="image-caption-strip">
+              <span class="caption-strong">Охлаждённый срез сегодняшнего утра</span>
+              <span class="caption-light">Подмосковный б-р, 1</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="features-strip">
+          <div class="feature-card">
+            <div class="feature-title">Без заморозки</div>
+            <div class="feature-text">Прямые утренние поставки с оптовой площадки Фуд Сити каждый день.</div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-title">Помол фарша при вас</div>
+            <div class="feature-text">Крутим фарш из выбранного вами куска мяса бесплатно при заказе.</div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-title">Бесплатная доставка</div>
+            <div class="feature-text">При заказе от 1000 рублей доставляем по всей Павшинской пойме до двери.</div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-title">Честное взвешивание</div>
+            <div class="feature-text">Точный вес до грамма и оплата при получении после вашей проверки.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Каталог продукции -->
+    <section class="section-catalog" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Витрина лавки</h2>
+            <p class="section-sub">Цены указаны за килограмм. Выберите нужный вес и добавьте в заказ.</p>
+          </div>
+        </div>
+
+        <!-- Табы категорий -->
+        <div class="catalog-tabs">
+          <button type="button" class="tab-btn active" data-category="all">Все позиции</button>
+          <button type="button" class="tab-btn" data-category="beef">Говядина</button>
+          <button type="button" class="tab-btn" data-category="pork">Свинина</button>
+          <button type="button" class="tab-btn" data-category="lamb">Баранина</button>
+          <button type="button" class="tab-btn" data-category="mince">Домашний фарш</button>
+          <button type="button" class="tab-btn" data-category="grill">Шашлык и гриль</button>
+          <button type="button" class="tab-btn" data-category="poultry">Фермерская птица</button>
+        </div>
+
+        <!-- Сетка товаров (динамически наполняется app.js) -->
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- Как устроена доставка и работа -->
+    <section class="section-process" id="process">
+      <div class="container">
+        <h2>Порядок работы мясника</h2>
+        <p class="section-sub">Каждый день по строгому графику, чтобы мясо на вашем столе было максимально свежим.</p>
+
+        <div class="process-grid">
+          <div class="step-card">
+            <div class="step-time">06:00</div>
+            <div class="step-heading">Отбор туш на Фуд Сити</div>
+            <div class="step-detail">Мясник лично проверяет клейма, цвет и упругость мяса на утреннем привозе.</div>
+          </div>
+          <div class="step-card">
+            <div class="step-time">08:30</div>
+            <div class="step-heading">Выкладка на витрину</div>
+            <div class="step-detail">Охлаждённая витрина на Подмосковном бульваре, 1 готова к визитам и заказам.</div>
+          </div>
+          <div class="step-card">
+            <div class="step-time">За 5 минут</div>
+            <div class="step-heading">Индивидуальная разделка</div>
+            <div class="step-detail">Нарезаем стейки нужной толщины, зачищаем филе или готовим свежий фарш.</div>
+          </div>
+          <div class="step-card">
+            <div class="step-time">За 40 минут</div>
+            <div class="step-heading">Доставка в термосумке</div>
+            <div class="step-detail">Курьер привозит мясо в термобоксе прямо до вашей квартиры в Пойме.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Условия доставки и самовывоз -->
+    <section class="section-delivery" id="delivery">
+      <div class="container">
+        <div class="delivery-layout">
+          <div class="delivery-info-box">
+            <h2>Доставка в Павшинской пойме</h2>
+            <p class="section-sub">Быстро привозим заказы по всему району в специальных термосумках.</p>
+
+            <div class="spec-list">
+              <div class="spec-row">
+                <span class="spec-k">Зона курьерской доставки</span>
+                <span class="spec-v">Вся Павшинская пойма (Красногорск)</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-k">Минимальная сумма</span>
+                <span class="spec-v">1000 рублей для бесплатной доставки</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-k">Время доставки</span>
+                <span class="spec-v">30–50 минут с момента заказа</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-k">Оплата</span>
+                <span class="spec-v">Наличными или переводом курьеру после проверки</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-k">Адрес для самовывоза</span>
+                <span class="spec-v">Красногорск, Подмосковный б-р, 1</span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-k">Режим лавки</span>
+                <span class="spec-v">Ежедневно с 08:30 до 21:00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="order-direct-card">
+            <h2>Быстрый заказ через мессенджеры</h2>
+            <p class="section-sub">Напишите мяснику напрямую: уточните наличие любимого отруба или оформите доставку.</p>
+
+            <div class="direct-buttons">
+              <a href="https://wa.me/79255401288?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%20%D0%B2%20%D0%BB%D0%B0%D0%B2%D0%BA%D0%B5%20%D0%9F%D1%80%D0%B0%D0%B9%D0%BC%20%D0%9C%D1%8F%D1%81%D0%BE" target="_blank" rel="noopener" class="btn-whatsapp">Написать в WhatsApp</a>
+              <a href="https://t.me/prime_myaso_bot" target="_blank" rel="noopener" class="btn-telegram">Написать в Telegram</a>
+              <a href="tel:+79255401288" class="btn-outline">Позвонить: +7 (925) 540-12-88</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Блок согласования демо-версии -->
+    <section class="demo-feedback-section" id="demoFeedback">
+      <div class="container">
+        <div class="demo-feedback-card">
+          <div class="demo-feedback-header">
+            <span class="demo-tag">Демо-версия на согласовании</span>
+            <h2>Оцените сайт мясной лавки</h2>
+            <p class="demo-text">Поделитесь вашим мнением: что нравится, что стоит изменить, какие отрубы или условия доставки добавить.</p>
+          </div>
+          <div class="demo-action-buttons">
+            <a href="https://wa.me/79255401288?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D0%BB%20%D1%81%D0%B0%D0%B9%D1%82%20%D0%BB%D0%B0%D0%B2%D0%BA%D0%B8%20%D0%9F%D1%80%D0%B0%D0%B9%D0%BC%20%D0%9C%D1%8F%D1%81%D0%BE.%20%D0%9C%D0%BE%D0%B8%20%D0%BF%D0%BE%D0%B6%D0%B5%D0%BB%D0%B0%D0%BD%D0%B8%D1%8F%3A%20" target="_blank" rel="noopener" class="btn-whatsapp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+              <span>Написать отзыв в WhatsApp</span>
+            </a>
+            <a href="https://t.me/prime_myaso_bot" target="_blank" rel="noopener" class="btn-telegram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              <span>Написать отзыв в Telegram</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Плавающая полоса корзины -->
+  <aside class="floating-cart-bar" id="floatingCartBar" aria-label="Плавающая панель заказа">
+    <div class="cart-bar-left">
+      <span class="cart-bar-items" id="cartBarCount">0 позиций</span>
+      <span class="cart-bar-sum" id="cartBarSum">0 рублей</span>
+    </div>
+    <button type="button" class="cart-bar-btn" id="openCartModalBtn">Оформить заказ</button>
+  </aside>
+
+  <!-- Модальное окно оформления -->
+  <div class="modal-backdrop" id="orderModalBackdrop">
+    <div class="modal-window">
+      <button type="button" class="modal-close-btn" id="modalCloseBtn" aria-label="Закрыть окно">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+      <h2>Ваш заказ</h2>
+      <div class="free-delivery-badge" id="deliveryStatusText">
+        Минимальный заказ от 1000 рублей по Павшинской пойме
+      </div>
+
+      <div class="modal-items-list" id="modalItemsList"></div>
+
+      <div style="display: flex; justify-content: space-between; align-items: baseline; margin: 12px 0 18px;">
+        <span style="font-size: 15px; color: var(--color-muted);">Итого к оплате:</span>
+        <span style="font-family: var(--font-display); font-size: 24px; color: var(--accent);" id="modalTotalSum">0 рублей</span>
+      </div>
+
+      <form id="orderForm" onsubmit="return false;">
+        <div class="form-group">
+          <label class="form-label" for="orderName">Ваше имя</label>
+          <input type="text" class="form-input" id="orderName" placeholder="Например, Александр">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="orderPhone">Телефон для подтверждения</label>
+          <input type="tel" class="form-input" id="orderPhone" placeholder="+7 925 123-45-67">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="orderAddress">Адрес в Павшинской пойме</label>
+          <input type="text" class="form-input" id="orderAddress" placeholder="Улица, дом, квартира">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="orderComment">Пожелания к разделке</label>
+          <textarea class="form-textarea" id="orderComment" placeholder="Сделать крупный помол, нарезать стейки по 3 см и так далее"></textarea>
+        </div>
+
+        <div class="modal-send-group">
+          <button type="button" class="btn-whatsapp" id="sendWhatsAppBtn">Отправить заказ в WhatsApp</button>
+          <button type="button" class="btn-telegram" id="sendTelegramBtn">Отправить заказ в Telegram</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Подвал сайта -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div style="font-family: var(--font-display); font-size: 18px; color: var(--color-text); margin-bottom: 4px;">ПРАЙМ МЯСО</div>
+        <div>Красногорск, микрорайон Павшинская пойма, Подмосковный бульвар, 1</div>
+        <div style="margin-top: 4px;">Телефон лавки: <a href="tel:+79255401288">+7 (925) 540-12-88</a></div>
+      </div>
+
+      <div class="credits-block">
+        Свежее охлаждённое мясо утренней поставки. Все заказы доставляются в герметичных термобоксах. Оплата курьеру при получении после проверки.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
